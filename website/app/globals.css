@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #000000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #000000;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(
+      circle at 50% -12%,
+      rgba(10, 10, 12, 0.98),
+      transparent 34rem
+    ),
+    radial-gradient(
+      circle at 50% 32%,
+      rgba(0, 191, 165, 0.08),
+      transparent 36rem
+    ),
+    #000000;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+nextjs-portal {
+  display: none !important;
+}
+
+::selection {
+  background: rgba(0, 191, 165, 0.28);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.glass-rim {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-rim::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  border-radius: inherit;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.16), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 22%);
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  padding: 1px;
+}
+
+.mesh-grid {
+  background-image:
+    linear-gradient(rgba(0, 191, 165, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(138, 155, 178, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.tabular-luxe {
+  font-variant-numeric: tabular-nums;
+}

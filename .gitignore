@@ -1,0 +1,38 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+backend/.venv/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.ruff_cache/
+
+# Flutter/Dart generated output
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+frontend/coverage/
+frontend/**/*.iml
+frontend/.idea/
+
+# Next.js generated output
+website/node_modules/
+website/.next/
+website/out/
+website/tsconfig.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+website/.env.local
+website/.env.development.local
+website/.env.test.local
+website/.env.production.local
